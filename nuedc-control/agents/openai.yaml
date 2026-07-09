@@ -1,0 +1,4 @@
+interface:
+  display_name: "NUEDC Control"
+  short_description: "Control-track NUEDC workflow for contest planning, bring-up, and reports"
+  default_prompt: "Use $nuedc-control to拆解控制类电赛题目并制定保底到加分的实现与联调计划。"
